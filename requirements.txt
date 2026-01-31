@@ -1,6 +1,6 @@
-tensorflow==2.10.0
+tensorflow==2.20.0
+numpy
 pandas
-numpy==1.23.5
 scikit-learn
 tensorboard
 matplotlib
